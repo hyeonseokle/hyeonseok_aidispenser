@@ -1,0 +1,8 @@
+﻿.venv/
+.venv_uart/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.db
+registered_faces/
