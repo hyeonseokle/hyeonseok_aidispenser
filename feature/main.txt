@@ -1,2 +1,13 @@
 cd C:\python_basic\ayuproject\feature
 python .\main.py
+
+
+
+AYU_main3_V18_repeat
+
+
+cd C:\python_basic\ayuproject\feature
+python .\AYU_main3_V18_repeat.py
+
+cd C:\python_basic\ayuproject\feature
+python .\AYU_main3_V18_crowd.py
